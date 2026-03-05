@@ -58,7 +58,7 @@ export default function App() {
     return (
         <AppLayout>
             <Routes>
-                <Route path="/" element={<Navigate to="/dashboard" replace />} />
+                <Route path="/" element={<Navigate to="/login" replace />} />
                 <Route path="/dashboard" element={<DashboardScreen />} />
                 <Route path="/organisations" element={<OrganisationsScreen />} />
                 <Route path="/organisations/:slug" element={<OrganisationProfile />} />

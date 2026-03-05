@@ -88,13 +88,17 @@ export function Sidebar() {
                     <Icons.Globe />How To
                 </NavLink>
             </div>
-            <div className="px-4 pb-4">
+            <div className="px-4 pb-3">
                 <Link to="/profile" className="flex items-center gap-3 px-3 py-2.5 rounded-lg bg-gray-50 border border-gray-100 hover:bg-emerald-50 hover:border-emerald-200 transition-all group">
                     <div className="w-8 h-8 rounded-lg bg-emerald-500 flex items-center justify-center text-white text-[12px] font-bold">YS</div>
                     <div className="min-w-0">
                         <p className="text-gray-900 text-[13px] font-semibold leading-tight truncate group-hover:text-emerald-700">Yakshith S</p>
                         <p className="text-gray-400 text-[11px]">Brand Account</p>
                     </div>
+                </Link>
+                <Link to="/login" className="flex items-center gap-2 px-3 py-2 mt-1.5 rounded-lg text-[12px] font-medium text-red-500 hover:bg-red-50 hover:text-red-600 transition-all">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M9 21H5a2 2 0 01-2-2V5a2 2 0 012-2h4" /><polyline points="16 17 21 12 16 7" /><line x1="21" y1="12" x2="9" y2="12" /></svg>
+                    Log Out
                 </Link>
             </div>
         </aside>
