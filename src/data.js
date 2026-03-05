@@ -351,3 +351,37 @@ export const currentUser = {
         { action: 'Applied', target: 'RCB Digital Partner RFP', detail: 'Digital Partner application submitted', time: '2d ago' },
     ],
 }
+
+/* ─── My Partners Data ─── */
+export const myPartners = [
+    { id: 1, company: 'Adidas', organisation: 'Mumbai Indians', type: 'Kit Supplier', status: 'Active', value: '$5M–$8M/yr', expiry: '2026-03-31', daysLeft: 26, keyContact: 'Arjun Mehta', email: 'a.mehta@mi.com' },
+    { id: 2, company: 'Heineken', organisation: 'Manchester City FC', type: 'Official Beer', status: 'Active', value: '$3M–$5M/yr', expiry: '2026-07-31', daysLeft: 148, keyContact: 'Sophie Chen', email: 's.chen@mancity.com' },
+    { id: 3, company: 'DraftKings', organisation: 'Dallas Cowboys', type: 'Betting Partner', status: 'Active', value: '$15M–$20M/yr', expiry: '2026-08-31', daysLeft: 179, keyContact: 'Chad Williams', email: 'c.williams@cowboys.com' },
+    { id: 4, company: 'Gatorade', organisation: 'Los Angeles Lakers', type: 'Official Hydration', status: 'Active', value: '$5M–$8M/yr', expiry: '2026-09-30', daysLeft: null, keyContact: 'Marcus Johnson', email: 'm.johnson@lakers.com' },
+    { id: 5, company: 'Pepsi', organisation: 'Los Angeles Lakers', type: 'Official Beverage', status: 'Active', value: '$10M–$15M/yr', expiry: '2026-12-31', daysLeft: null, keyContact: 'Emily Rivera', email: 'e.rivera@lakers.com' },
+    { id: 6, company: 'Mastercard', organisation: 'New York Yankees', type: 'Official Partner', status: 'Active', value: '$8M–$12M/yr', expiry: '2027-03-31', daysLeft: null, keyContact: 'Rachel Thompson', email: 'r.thompson@yankees.com' },
+    { id: 7, company: 'Heineken', organisation: 'New York Yankees', type: 'Official Beer', status: 'Active', value: '$5M–$8M/yr', expiry: '2027-03-31', daysLeft: null, keyContact: 'David Kim', email: 'd.kim@yankees.com' },
+    { id: 8, company: 'Etihad Airways', organisation: 'Manchester City FC', type: 'Shirt Sponsor', status: 'Active', value: '$60M–$70M/yr', expiry: '2027-06-30', daysLeft: null, keyContact: 'James Whitfield', email: 'j.whitfield@mancity.com' },
+    { id: 9, company: 'DraftKings', organisation: 'New York Yankees', type: 'Betting Partner', status: 'Active', value: '$12M–$18M/yr', expiry: '2027-06-30', daysLeft: null, keyContact: 'Lisa Park', email: 'l.park@yankees.com' },
+    { id: 10, company: 'Cisco', organisation: 'Manchester City FC', type: 'Tech Partner', status: 'Active', value: '$5M–$10M/yr', expiry: '2027-12-31', daysLeft: null, keyContact: 'James Whitfield', email: 'j.whitfield@mancity.com' },
+    { id: 11, company: 'SAP', organisation: 'Dallas Cowboys', type: 'Tech Partner', status: 'Active', value: '$8M–$12M/yr', expiry: '2027-12-31', daysLeft: null, keyContact: 'Priya Sharma', email: 'p.sharma@cowboys.com' },
+    { id: 12, company: 'Nike', organisation: 'Los Angeles Lakers', type: 'Kit Supplier', status: 'Active', value: '$150M+/yr (league-wide)', expiry: '2028-09-30', daysLeft: null, keyContact: 'Marcus Johnson', email: 'm.johnson@lakers.com' },
+    { id: 13, company: 'Emirates', organisation: 'Real Madrid CF', type: 'Jersey Front', status: 'Active', value: '£70M/yr', expiry: '2026-06-30', daysLeft: 117, keyContact: 'Antonio Pérez', email: 'a.perez@realmadrid.com' },
+    { id: 14, company: 'Adidas', organisation: 'Real Madrid CF', type: 'Kit Supplier', status: 'Active', value: '£92M/yr', expiry: '2031-06-30', daysLeft: null, keyContact: 'Antonio Pérez', email: 'a.perez@realmadrid.com' },
+    { id: 15, company: 'Jio', organisation: 'Mumbai Indians', type: 'Title Sponsor', status: 'Active', value: '£10M/yr', expiry: '2025-12-31', daysLeft: 301, keyContact: 'Arun Nair', email: 'a.nair@mi.com' },
+    { id: 16, company: 'Puma', organisation: 'Manchester United FC', type: 'Footwear', status: 'Active', value: '£6.7M/yr', expiry: '2027-01-31', daysLeft: null, keyContact: 'Richard Collins', email: 'r.collins@manutd.com' },
+    { id: 17, company: 'Under Armour', organisation: 'Tottenham Hotspur', type: 'Kit Supplier', status: 'Active', value: '$30M/yr', expiry: '2028-06-30', daysLeft: null, keyContact: 'Daniel Levy', email: 'd.levy@thfc.com' },
+    { id: 18, company: 'Red Bull', organisation: 'New York Red Bulls', type: 'Title Sponsor', status: 'Active', value: '$15M/yr', expiry: '2029-12-31', daysLeft: null, keyContact: 'Marc de Grandpre', email: 'm.degrandpre@redbulls.com' },
+    { id: 19, company: 'Amaze Batteries', organisation: 'Chennai Super Kings', type: 'Title Sponsor', status: 'Active', value: '£6.7M/yr', expiry: '2025-12-31', daysLeft: 301, keyContact: 'Priya Sharma', email: 'p.sharma@csk.com' },
+    { id: 20, company: 'Muthoot Fincorp', organisation: 'Royal Challengers Bangalore', type: 'Title Sponsor', status: 'Active', value: '£5M/yr', expiry: '2025-12-31', daysLeft: 301, keyContact: 'Rajesh Kumar', email: 'r.kumar@rcb.com' },
+]
+
+/* ─── How-To Guide Steps ─── */
+export const howToSteps = [
+    { id: 1, title: 'Search Organisations', icon: '🔍', description: 'Browse 2,300+ sports organisations worldwide. Filter by sport, league, country, and sponsorship status to find the perfect partner.', features: ['Advanced filters', 'Save searches', 'Export results'] },
+    { id: 2, title: 'Read Organisation Profiles', icon: '📊', description: 'Deep-dive into any organisation\'s profile — view their sponsors, key contacts, audience data, social media reach, and available sponsorship categories.', features: ['Sponsor mapping', 'Contact details', 'Audience insights'] },
+    { id: 3, title: 'Connect with Decision Makers', icon: '🤝', description: 'Identify and reach out to the right people — commercial directors, partnership managers, and executives at sports organisations.', features: ['Contact database', 'Direct email', 'LinkedIn profiles'] },
+    { id: 4, title: 'Track Your Pipeline', icon: '📈', description: 'Manage your sponsorship deals from first contact to close. Track deal stages, values, and next steps all in one place.', features: ['Deal stages', 'Value tracking', 'Activity timeline'] },
+    { id: 5, title: 'Apply to Tenders', icon: '📋', description: 'Respond to open sponsorship opportunities. Sports organisations post RFPs for available sponsorship categories.', features: ['Open tenders', 'Application tracking', 'Deadline alerts'] },
+    { id: 6, title: 'Manage Partners', icon: '🛡️', description: 'Keep track of all your active partnerships in one place. Monitor expiry dates, values, and key contacts.', features: ['Partnership table', 'Expiry alerts', 'CSV import/export'] },
+]

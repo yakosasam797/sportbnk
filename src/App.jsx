@@ -1,4 +1,4 @@
-import { Routes, Route, Navigate } from 'react-router-dom'
+import { Routes, Route, Navigate, useLocation } from 'react-router-dom'
 import { Sidebar } from './components/Shared'
 import DashboardScreen from './screens/Dashboard'
 import OrganisationsScreen from './screens/Organisations'
@@ -9,32 +9,17 @@ import TendersScreen from './screens/Tenders'
 import PipelineScreen from './screens/Pipeline'
 import SponsorProfile from './screens/SponsorProfile'
 import MyProfile from './screens/MyProfile'
+import MyPartnersScreen from './screens/MyPartners'
+import HowToScreen from './screens/HowTo'
+import LoginScreen from './screens/Login'
+import RegisterScreen from './screens/Register'
 
-export default function App() {
+function AppLayout({ children }) {
     return (
         <div className="flex min-h-screen bg-gray-50">
             <Sidebar />
             <main className="ml-[220px] flex-1 p-5 overflow-x-hidden">
-                <Routes>
-                    <Route path="/" element={<Navigate to="/dashboard" replace />} />
-                    <Route path="/dashboard" element={<DashboardScreen />} />
-                    <Route path="/organisations" element={<OrganisationsScreen />} />
-                    <Route path="/organisations/:slug" element={<OrganisationProfile />} />
-                    <Route path="/organisations/:slug/pipeline" element={<PipelineConfirmation />} />
-                    <Route path="/organisations/:slug/sponsors" element={<OrganisationProfile />} />
-                    <Route path="/organisations/:slug/people" element={<OrganisationProfile />} />
-                    <Route path="/organisations/:slug/audience" element={<OrganisationProfile />} />
-                    <Route path="/organisations/:slug/deals" element={<OrganisationProfile />} />
-                    <Route path="/organisations/:slug/:contactSlug" element={<ContactProfile />} />
-                    <Route path="/sponsors/:sponsorSlug" element={<SponsorProfile />} />
-                    <Route path="/tenders" element={<TendersScreen />} />
-                    <Route path="/pipeline" element={<PipelineScreen />} />
-                    <Route path="/profile" element={<MyProfile />} />
-                    <Route path="/people" element={<PlaceholderScreen title="People" subtitle="Decision-maker database — coming soon" />} />
-                    <Route path="/companies" element={<PlaceholderScreen title="Companies" subtitle="Brand & agency tracker — coming soon" />} />
-                    <Route path="/partners" element={<PlaceholderScreen title="My Partners" subtitle="Partnership management — coming soon" />} />
-                    <Route path="/signals" element={<PlaceholderScreen title="Signals" subtitle="AI-detected market signals — coming soon" />} />
-                </Routes>
+                {children}
             </main>
         </div>
     )
@@ -54,5 +39,45 @@ function PlaceholderScreen({ title, subtitle }) {
                 <p className="text-[13px] text-gray-400 mt-1">Check back soon for updates</p>
             </div>
         </div>
+    )
+}
+
+export default function App() {
+    const location = useLocation()
+    const isAuthPage = ['/login', '/register'].includes(location.pathname)
+
+    if (isAuthPage) {
+        return (
+            <Routes>
+                <Route path="/login" element={<LoginScreen />} />
+                <Route path="/register" element={<RegisterScreen />} />
+            </Routes>
+        )
+    }
+
+    return (
+        <AppLayout>
+            <Routes>
+                <Route path="/" element={<Navigate to="/dashboard" replace />} />
+                <Route path="/dashboard" element={<DashboardScreen />} />
+                <Route path="/organisations" element={<OrganisationsScreen />} />
+                <Route path="/organisations/:slug" element={<OrganisationProfile />} />
+                <Route path="/organisations/:slug/pipeline" element={<PipelineConfirmation />} />
+                <Route path="/organisations/:slug/sponsors" element={<OrganisationProfile />} />
+                <Route path="/organisations/:slug/people" element={<OrganisationProfile />} />
+                <Route path="/organisations/:slug/audience" element={<OrganisationProfile />} />
+                <Route path="/organisations/:slug/deals" element={<OrganisationProfile />} />
+                <Route path="/organisations/:slug/:contactSlug" element={<ContactProfile />} />
+                <Route path="/sponsors/:sponsorSlug" element={<SponsorProfile />} />
+                <Route path="/tenders" element={<TendersScreen />} />
+                <Route path="/pipeline" element={<PipelineScreen />} />
+                <Route path="/profile" element={<MyProfile />} />
+                <Route path="/partners" element={<MyPartnersScreen />} />
+                <Route path="/how-to" element={<HowToScreen />} />
+                <Route path="/people" element={<PlaceholderScreen title="People" subtitle="Decision-maker database — coming soon" />} />
+                <Route path="/companies" element={<PlaceholderScreen title="Companies" subtitle="Brand & agency tracker — coming soon" />} />
+                <Route path="/signals" element={<PlaceholderScreen title="Signals" subtitle="AI-detected market signals — coming soon" />} />
+            </Routes>
+        </AppLayout>
     )
 }
